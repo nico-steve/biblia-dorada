@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Biblia Dorada</title>
+  <link rel="stylesheet" href="index.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <main>
+    <div class="theme-switch-wrapper">
+      <label class="theme-switch" for="theme-toggle" aria-label="Toggle dark mode">
+        <input type="checkbox" id="theme-toggle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+    <h1>Biblia Dorada</h1>
+    <div class="controls">
+      <div class="select-group">
+        <label for="book-select">Libro:</label>
+        <select id="book-select" aria-label="Select a book of the Bible"></select>
+      </div>
+      <div class="select-group">
+        <label for="chapter-select">Capítulo:</label>
+        <select id="chapter-select" disabled aria-label="Select a chapter"></select>
+      </div>
+      <div class="select-group">
+        <label for="verse-select">Versículo:</label>
+        <select id="verse-select" disabled aria-label="Select a verse"></select>
+      </div>
+      <button id="fetch-button" disabled>Obtener Versículo</button>
+    </div>
+    <div id="analysis-chain" aria-live="polite">
+      <!-- Verse analysis blocks will be dynamically inserted here -->
+    </div>
+  </main>
+  <script type="importmap">
+  {
+    "imports": {
+      "@google/genai": "https://esm.sh/@google/genai@^0.8.0"
+    }
+  }
+  </script>
+  <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

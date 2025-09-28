@@ -1,0 +1,5 @@
+{
+  "name": "biblia-dorada",
+  "description": "Biblia Dorada: An application to select a book, chapter, and verse from the Reina Valera 1960 Bible to display its text, a theological analysis, and related passages using the Gemini API.",
+  "requestFramePermissions": []
+}
